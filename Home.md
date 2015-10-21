@@ -1,18 +1,18 @@
 # REST API Reporting
 
-[Overview of REST Reporting Calls]
+[[Overview of REST Reporting Calls]]
 
 ## Collection QC Report
 
 [[images/coll1.jpg]]
 
-[Collection QC Report Screenshots]
+[[Collection QC Report Screenshots]]
 
 ## Metadata Query Report
 
 [[images/query1.jpg]]
 
-[Metadata Query Report Screenshots]
+[[Metadata Query Report Screenshots]]
 
 # Collection Report
 ![image](https://cloud.githubusercontent.com/assets/1111057/9948940/b88cf894-5d5c-11e5-9dee-054fd4950df6.png)
