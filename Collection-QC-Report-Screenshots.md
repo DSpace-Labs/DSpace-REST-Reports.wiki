@@ -1,17 +1,33 @@
-# Collection Report
-![image](https://cloud.githubusercontent.com/assets/1111057/9948940/b88cf894-5d5c-11e5-9dee-054fd4950df6.png)
+#### Initial Report Display
 
-## Collection Report - Filter for "Document" Items, "Image" Items, and Mixed Items
-![image](https://cloud.githubusercontent.com/assets/1111057/9948955/e2fc86d0-5d5c-11e5-9c21-d55fb5e70cbc.png)
+![](images/coll0.jpg)
 
-## Collection Report including filtered results
-![image](https://cloud.githubusercontent.com/assets/1111057/9948964/ff5d87d4-5d5c-11e5-9e01-9b7aef93c77d.png)
+#### Select Filters of Interest
 
-## Collection Report - Display Items
-![image](https://cloud.githubusercontent.com/assets/1111057/9949004/85d65ebc-5d5d-11e5-8a8d-d6120658f8bd.png)
+![](images/coll0a.jpg)
 
-## Collection Report - Add Creator and Date Created to Report
-![image](https://cloud.githubusercontent.com/assets/1111057/9949028/bb53fde2-5d5d-11e5-84ce-851ada49327e.png)
+#### View Filtered Counts
 
-## Collection Report with Created and Date Created
-![image](https://cloud.githubusercontent.com/assets/1111057/9949039/d5c9076c-5d5d-11e5-866a-bfa5e41ff398.png)
+![](images/coll1.jpg)
+
+#### View Items of Interest
+
+![](images/coll1a.jpg)
+
+![](images/coll2.jpg)
+
+#### Select additional fields to display
+
+![](images/coll3.jpg)
+
+#### View Updated Results
+
+![](images/coll4.jpg)
+
+#### Download CSV File for Metadata Update
+
+![](images/coll5.jpg)
+
+#### CSV File ready compatible with DSpace Metadata Update
+
+![](images/coll6.jpg)
