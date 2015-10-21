@@ -1,6 +1,6 @@
 # Collection QC Report
 
-![](coll1.jpg)
+[[coll1.jpg]]
 
 
 
