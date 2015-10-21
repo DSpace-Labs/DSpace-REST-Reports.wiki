@@ -1,18 +1,18 @@
-# Collection QC Report
+# REST API Reporting
+
+[Overview of REST Reporting Calls]
+
+## Collection QC Report
 
 [[images/coll1.jpg]]
 
-![](images/coll1.jpg)
+[Collection QC Report Screenshots]
 
+## Metadata Query Report
 
-# GET /rest: Ask the REST API for report-related requests
-![image](https://cloud.githubusercontent.com/assets/1111057/9948902/4d07728e-5d5c-11e5-9c96-5ddfe61a8df1.png)
+[[images/query1.jpg]]
 
-# GET /rest/reports: Ask the REST API for available reports
-![image](https://cloud.githubusercontent.com/assets/1111057/9948911/5ea377d6-5d5c-11e5-9835-145a5da80f8e.png)
-
-# GET /rest/filters: Ask the REST API for available filters
-![image](https://cloud.githubusercontent.com/assets/1111057/9948931/980dd976-5d5c-11e5-8f79-66b754a4ed7d.png)
+[Metadata Query Report Screenshots]
 
 # Collection Report
 ![image](https://cloud.githubusercontent.com/assets/1111057/9948940/b88cf894-5d5c-11e5-9dee-054fd4950df6.png)
