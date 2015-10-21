@@ -2,6 +2,7 @@
 
 [[coll1.jpg]]
 
+![](coll1.jpg)
 
 
 # GET /rest: Ask the REST API for report-related requests
