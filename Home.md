@@ -1,3 +1,9 @@
+# Collection QC Report
+
+![](coll1.jpg)
+
+
+
 # GET /rest: Ask the REST API for report-related requests
 ![image](https://cloud.githubusercontent.com/assets/1111057/9948902/4d07728e-5d5c-11e5-9c96-5ddfe61a8df1.png)
 
