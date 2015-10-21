@@ -1,4 +1,9 @@
-# REST API Reporting
+This project is intended as an optional add-on to DSpace to provide Quality Control Reporting for Collection Managers.
+
+These reports utilize the DSpace REST API to provide a Collection Manager with
+
+* an overview of their collections
+* a tool to query metadata for consistency
 
 [[Overview of REST Reporting Calls]]
 
