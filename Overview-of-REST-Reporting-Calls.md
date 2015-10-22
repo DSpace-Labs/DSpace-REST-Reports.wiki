@@ -9,7 +9,10 @@ Ask the REST API for report-related requests
 
 # GET /rest/reports
 Ask the REST API for available reports.  These have been configured in rest.cfg.
-![image](https://cloud.githubusercontent.com/assets/1111057/9948911/5ea377d6-5d5c-11e5-9835-145a5da80f8e.png)
+* collection
+** ../static/rest/index.html
+* item-query
+** ../static/rest/query.html
 
 # GET /rest/reports/[report name]
 This will re-direct to the configured report
