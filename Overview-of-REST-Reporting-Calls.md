@@ -16,4 +16,4 @@ This will re-direct to the configured report
 
 # GET /rest/filters
 Ask the REST API for available filters.  These have been configured in rest.cfg.
-![image](https://cloud.githubusercontent.com/assets/1111057/9948931/980dd976-5d5c-11e5-8f79-66b754a4ed7d.png)
+![image](images/filters.jpg)
