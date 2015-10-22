@@ -9,10 +9,8 @@ Ask the REST API for report-related requests
 
 # GET /rest/reports
 Ask the REST API for available reports.  These have been configured in rest.cfg.
-* collection
-** ../static/rest/index.html
-* item-query
-** ../static/rest/query.html
+* *collection*: ../static/rest/index.html
+* *item-query*: ../static/rest/query.html
 
 # GET /rest/reports/[report name]
 This will re-direct to the configured report
