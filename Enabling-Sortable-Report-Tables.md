@@ -1,11 +1,19 @@
 ## Enabling Sortable Report Tables with sortable.js
 
-* Install http://www.kryogenix.org/code/browser/sorttable/
+* Install sortable.js http://www.kryogenix.org/code/browser/sorttable/ 
+* Add to /dspace/modules/xmlui/src/main/webapp/static/rest-aux
 * Include sortable.js in index.html and query.html
+
+CHANGE
 ```
-    <!-- sortable.js can be obtained at http://www.kryogenix.org/code/browser/sorttable/ -->
-    <script src="sorttable.js"></script>
+   <!-- <script src="../rest-aux/sorttable.js"></script> -->
 ```
+TO
+```
+   <script src="../rest-aux/sorttable.js"></script>
+```
+
+
 * Enable sortable in the report code in restCollReport.js and restQueryReport.js
 
 CHANGE
