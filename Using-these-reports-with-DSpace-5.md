@@ -1,5 +1,6 @@
 ## Using this code with DSpace5
 * Install https://github.com/DSpace/DSpace/pull/1062
+* This code also exists at https://github.com/Georgetown-University-Libraries/DSpace/tree/rest-reports-for-5_x
 * Add the following code into restCollReport.js and restQuery.js to pull the correct id for each DSpace Object
 
 ```
